@@ -1,0 +1,2 @@
+Enter date to validate in MM/DD/YYYY format: 03/25/1965
+3 25 1965 is a valid date

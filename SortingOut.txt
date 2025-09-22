@@ -1,0 +1,5 @@
+Please enter 3 integers to be sorted 
+79
+13
+67
+The numbers in order are 13 67 79

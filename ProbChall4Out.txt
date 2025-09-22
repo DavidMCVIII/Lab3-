@@ -1,0 +1,7 @@
+Enter score for exam 1: 
+93
+Enter score for exam 2: 
+84
+Enter score for exam 3: 
+91
+With an average score of 89.3, your grade is B
